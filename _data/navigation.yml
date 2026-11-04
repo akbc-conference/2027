@@ -2,6 +2,8 @@
   url: "/"
   side: left
   dropdown:
+  - title: "AKBC 2026"
+    url: "https://akbc.ws/2026"
   - title: "AKBC 2022"
     url: "https://akbc.ws/2022"
   - title: "AKBC 2021"
@@ -15,6 +17,10 @@
 
 - title: Shared Task
   url: "/shared-task/"
+  side: left
+
+- title: Speakers
+  url: "/#speakers"
   side: left
 
 - title: Organization
