@@ -32,7 +32,7 @@ Deadlines and other important dates: **TBD**.
 <div class="speakers-grid">
 {% for s in site.data.speakers %}
   <div class="speaker-card">
-    <a href="{{ s.url }}" aria-label="{{ s.name }}'s website"><div class="speaker-photo-placeholder" aria-hidden="true">{{ s.initials }}</div></a>
+    <a href="{{ s.url }}"><img src="{{ site.baseurl }}/assets/img/{{ s.thumbnail }}" alt="{{ s.name }}"></a>
     <div class="speaker-name"><a href="{{ s.url }}">{{ s.name }}</a></div>
     <div class="speaker-affil">{{ s.institution }}</div>
   </div>

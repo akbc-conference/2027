@@ -96,18 +96,11 @@ img
   width: 12em;
   text-align: center;
 }
-.speaker-photo-placeholder {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  width: 10em;
-  height: 10em;
+.speaker-card img {
+  width: 160px;
+  height: 160px;
   border-radius: 50%;
-  background: $ci-1;
-  color: #fff;
-  font-family: $header-font-family;
-  font-size: 2.25em;
-  font-weight: bold;
+  object-fit: cover;
 }
 .speaker-card .speaker-name {
   margin-top: 0.5em;

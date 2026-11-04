@@ -10,6 +10,18 @@
     url: "https://akbc.ws/2021"
   - title: "AKBC 2020"
     url: "https://akbc.ws/2020"
+  - title: "AKBC 2019"
+    url: "https://akbc.ws/2019"
+  - title: "AKBC 2017"
+    url: "https://akbc.ws/2017"
+  - title: "AKBC 2016"
+    url: "https://akbc.ws/2016"
+  - title: "AKBC 2014"
+    url: "https://akbc.ws/2014"
+  - title: "AKBC 2013"
+    url: "https://akbc.ws/2013"
+  - title: "AKBC 2012"
+    url: "https://akbc.ws/2012"
 
 - title: Dates
   url: "/#dates"
