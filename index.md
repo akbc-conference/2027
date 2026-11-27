@@ -2,12 +2,13 @@
 title: Automated Knowledge Base Construction 2027
 display_title: "12th Workshop on<br>Automated Knowledge Base Construction"
 layout: page-fullwidth
-image:
-  title: "https://www.akbc.ws/2027/assets/img/kyoto.jpg"
+header:
+  image_fullwidth: "kiyomizu-dera-2016.jpg"
+  image_position_y: 43
 permalink: /
 ---
 
-Co-located with [ACL 2027](https://2027.aclweb.org/) in Kyoto, Japan &mdash; **August 18 or 19, 2027**. The exact workshop day is TBD.
+Co-located with [ACL 2027](https://2027.aclweb.org/) in Kyoto, Japan &mdash; **August 21–22, 2027**.
 
 The Automated Knowledge Base Construction (AKBC) workshop brings together researchers and practitioners working on the construction, integration, and use of structured knowledge. Knowledge bases can provide factual grounding, provenance, and reliable reasoning for language technologies, including large language models.
 
@@ -23,7 +24,14 @@ AKBC 2027 will include a shared task on using large language models (LLMs) for k
 
 ## Important Dates
 
-Deadlines and other important dates: **TBD**.
+| Event | Date |
+| --- | --- |
+| Call for workshop papers | January 2027 |
+| Direct paper submission deadline | April 2027 |
+| Pre-reviewed ARR commitment deadline | April 2027 |
+| Notification of acceptance | May 2027 |
+| Camera-ready paper due | June 2027 |
+| Workshop dates | August 21–22, 2027 |
 
 <a name="speakers"></a>
 
@@ -48,3 +56,5 @@ Deadlines and other important dates: **TBD**.
   <li>{% if o.url %}<a href="{{ o.url }}">{{ o.name }}</a>{% else %}{{ o.name }}{% endif %} ({{ o.location }})</li>
 {% endfor %}
 </ul>
+
+*Cover photo: [Kiyomizu-dera, Kyoto, November 2016](https://commons.wikimedia.org/wiki/File:Kiyomizu-dera,_Kyoto,_November_2016_-02.jpg) by [Martin Falbisoner](https://commons.wikimedia.org/wiki/User:Martin_Falbisoner), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Resized and cropped for the banner; the photo remains available under the same licence.*

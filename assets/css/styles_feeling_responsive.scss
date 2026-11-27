@@ -156,3 +156,57 @@ img
     width: 100%;
   }
 }
+
+/* Match the 2026 banner and wordmark proportions with the Kyoto image. */
+#masthead {
+  height: 518px !important;
+  position: relative;
+}
+#masthead .row {
+  position: absolute;
+  top: 20px;
+  left: 0;
+  right: 0;
+}
+#masthead #logo.logo-wordmark {
+  display: flex;
+  align-items: flex-start;
+  gap: 1em;
+  color: #111;
+  max-width: 100%;
+  text-decoration: none;
+  width: max-content;
+}
+#masthead #logo.logo-wordmark img {
+  display: block;
+  flex-shrink: 0;
+  width: 110px !important;
+  max-width: 110px;
+  margin: 0;
+}
+#masthead #logo .wordmark {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.05;
+  font-family: "Lato", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-weight: 600;
+  font-size: 1.5em;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  color: #1a1a1a;
+  padding-top: 0.2em;
+}
+#masthead #logo .wordmark em {
+  font-style: normal;
+  color: #1E548C;
+  font-size: 0.55em;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  margin-left: 0.3em;
+  vertical-align: middle;
+}
+@media (max-width: 640px) {
+  #masthead { height: 240px !important; }
+  #masthead #logo.logo-wordmark img { width: 70px !important; }
+  #masthead #logo .wordmark { font-size: 0.95em; }
+}

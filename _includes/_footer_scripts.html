@@ -9,10 +9,17 @@
 
 
 {% if page.header.image_fullwidth %}
+{% if page.header.image_position_y != nil %}
+<script>
+  document.getElementById('masthead').style.background = 'url("{{ site.baseurl }}/assets/img/{{ page.header.image_fullwidth }}") center {{ page.header.image_position_y }}% / cover no-repeat';
+</script>
+<script src="{{ site.baseurl }}/assets/js/banner-adjuster.js"></script>
+{% else %}
 <script>
   $("#masthead").backstretch("{{ site.baseurl }}/assets/img/{{ page.header.image_fullwidth }}", { fade: 700 });
   $("#masthead-with-text").backstretch("{{ site.baseurl }}/assets/img/{{ page.header.image_fullwidth }}", { fade: 700 });
 </script>
+{% endif %}
 {% endif %}
 
 
