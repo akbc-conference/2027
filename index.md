@@ -8,7 +8,7 @@ header:
 permalink: /
 ---
 
-Co-located with [ACL 2027](https://2027.aclweb.org/) in Kyoto, Japan &mdash; **August 17 or 18, 2027**.
+Co-located with [ACL 2027](https://2027.aclweb.org/) in Kyoto, Japan &mdash; **August 18 or 19, 2027**.
 
 The Automated Knowledge Base Construction (AKBC) workshop brings together researchers and practitioners working on the construction, integration, and use of structured knowledge. Knowledge bases can provide factual grounding, provenance, and reliable reasoning for language technologies, including large language models.
 
