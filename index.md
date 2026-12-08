@@ -35,12 +35,12 @@ AKBC 2027 will include a shared task on using large language models (LLMs) for k
 
 <a name="speakers"></a>
 
-## Keynote Speakers
+## Tentative Keynote Speakers
 
 <div class="speakers-grid">
 {% for s in site.data.speakers %}
   <div class="speaker-card">
-    <a href="{{ s.url }}"><img src="{{ site.baseurl }}/assets/img/{{ s.thumbnail }}" alt="{{ s.name }}"></a>
+    {% if s.thumbnail %}<a href="{{ s.url }}"><img src="{{ site.baseurl }}/assets/img/{{ s.thumbnail }}" alt="{{ s.name }}"></a>{% endif %}
     <div class="speaker-name"><a href="{{ s.url }}">{{ s.name }}</a></div>
     <div class="speaker-affil">{{ s.institution }}</div>
   </div>
