@@ -57,7 +57,7 @@ the task is not about slot filling anymore.
 
 ## Important Dates
 
-| Activity | Tentative date |
+| Activity | Date |
 | --- | --- |
 | Development data and leaderboard | Monday, February 1 |
 | Test data and leaderboard | Monday, June 7 |
@@ -169,8 +169,6 @@ so that every step can be inspected.
 | Cap | The first 500 triples of each entity, in file order, are kept. |
 | Same-fact duplicates | Triples that state the same fact as an earlier triple of the same entity in other words are dropped, so that paraphrasing a fact does not raise the score. GLM-5.3-Flash reads each entity's triples and lists the repetitions, each with a reason. Two triples count as the same fact when each implies the other: wording, units and formatting may differ, and a bracket that only describes a value adds nothing; a more specific or more precise value, a different relation or a merely related value is a different fact. The earliest triple of each group is kept. |
 
-Every dropped row is listed with its reason in the evaluation report of the submission.
-
 For the baseline below, checking dropped about a third of the rows, mostly exact duplicates: long answers of the
 model tend to repeat themselves.
 
@@ -272,7 +270,7 @@ ranks by F1.
 
 Every team that submits to the test phase writes a system paper describing its system. The papers are archival:
 accepted papers appear in the AKBC 2027 workshop proceedings in the ACL Anthology. Papers are submitted on
-OpenReview.
+[OpenReview](https://openreview.net/group?id=aclweb.org/ACL/2027/Workshop/AKBC_Shared_Task).
 
 | | |
 | --- | --- |
