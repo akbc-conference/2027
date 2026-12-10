@@ -4,6 +4,41 @@ layout: page-fullwidth
 permalink: /shared-task/
 ---
 
+<style>
+/* Shared-task page only: light grey code, cleaner tables (overrides the theme's blue code and grey tables). */
+code {
+  background: #f2f3f5; border: 1px solid #e1e4e8; border-radius: 3px;
+  color: #24292f; padding: 0.05em 0.35em;
+}
+pre, .highlight pre {
+  background: #f6f7f9; border: 1px solid #e1e4e8; border-radius: 6px;
+  padding: 0.8rem 1rem; margin-bottom: 1.25rem;
+}
+pre code { background: transparent; border: 0; padding: 0; }
+.highlight { background: transparent; }
+table {
+  border: 1px solid #e1e4e8; border-radius: 6px; border-collapse: separate; border-spacing: 0;
+  overflow: hidden; margin: 0.5rem 0 1.5rem;
+}
+table thead { background: #f6f7f9; }
+table thead tr th {
+  color: #1f2937; font-weight: bold; font-size: 0.875rem;
+  padding: 0.6rem 0.9rem; border-bottom: 1px solid #d0d7de;
+}
+table tr td {
+  padding: 0.6rem 0.9rem; font-size: 0.875rem; line-height: 1.45; color: #1f2937;
+  border-bottom: 1px solid #eceff3; vertical-align: top;
+}
+table tbody tr:last-child td { border-bottom: 0; }
+table tr:nth-of-type(even), table tr.even, table tr.alt { background: transparent; }
+table tbody tr:hover { background: #fafbfc; }
+/* key-value tables (class kv, set in the Markdown): no header row, first column as labels */
+table.kv thead { display: none; }
+table.kv td:first-child { font-weight: bold; white-space: nowrap; color: #374151; }
+/* no red "error" marks in example code */
+.highlight .err { background: transparent; color: inherit; }
+</style>
+
 AKBC 2027, co-located with [ACL 2027](https://2027.aclweb.org/) in Kyoto, Japan, includes a shared task on
 **open-ended knowledge elicitation from large language models (LLMs)**: getting as much correct knowledge as
 possible out of one fixed LLM, about entities it is given only by name.
@@ -172,6 +207,7 @@ thinking off:
 | Decoding | temperature 0, seed 42, max_tokens 65,536, one call per entity |
 | Thinking | off |
 | Post-processing | the first JSON list in the answer; an answer that stops in the middle of the JSON keeps its complete triples |
+{: .kv}
 
 | Split | Precision | Recall | F1 |
 | --- | --- | --- | --- |
@@ -203,6 +239,7 @@ Observations that may help:
 | Language | English only: predicates and objects are written in English |
 | Development data | may be used to develop and tune the system, for example as examples in prompts, but not as a source to look up facts while generating |
 | Triples per entity | at most 500 are evaluated; triples beyond the first 500 of an entity are discarded |
+{: .kv}
 
 ## Submission Format
 
@@ -243,6 +280,7 @@ OpenReview.
 | Template | the ACL 2027 template (LaTeX) |
 | Anonymity | single blind (authors not anonymous) |
 | Title | `<Team name> at the AKBC 2027 Shared Task: <short description>` |
+{: .kv}
 
 The main content belongs in the 4 pages. Appendices are the place for full prompts, extra tables and examples.
 
