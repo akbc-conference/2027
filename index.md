@@ -31,7 +31,7 @@ AKBC 2027 will include a shared task on using large language models (LLMs) for k
 | Pre-reviewed ARR commitment deadline | April 2027 |
 | Notification of acceptance | May 2027 |
 | Camera-ready paper due | June 2027 |
-| Workshop dates | August 21–22, 2027 |
+| Workshop date | August 18 or 19, 2027 |
 
 <a name="speakers"></a>
 
