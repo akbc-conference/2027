@@ -321,6 +321,12 @@ included for research use.
     <div style="margin-top: 0.4em; font-weight: bold;">Tuan-Phong Nguyen</div>
     <div style="font-size: 0.85em;">VNU University of Engineering and Technology</div>
   </div>
+  <div style="width: 150px; text-align: center;">
+    <img src="{{ '/static/img/mike.jpg' | relative_url }}" alt="Mike Zhang"
+         style="width: 110px; height: 110px; object-fit: cover; border-radius: 50%;">
+    <div style="margin-top: 0.4em; font-weight: bold;">Mike Zhang</div>
+    <div style="font-size: 0.85em;">University of Copenhagen</div>
+  </div>
 </div>
 
 To get in contact with the organizing committee, join the shared task's
