@@ -62,7 +62,7 @@ the task is not about slot filling anymore.
 | Development data and leaderboard | Monday, February 1 |
 | Test data and leaderboard | Tuesday, May 18 |
 | Test submission deadline | Thursday, May 20 |
-| Submission of system papers and code | Wednesday, May 26 |
+| Submission of system papers and code | Thursday, May 27 |
 | Author notification and winner announcement | Wednesday, June 16 |
 | Camera-ready system papers | Friday, June 25 |
 | Shared-task presentations at AKBC / ACL 2027 | August 18 or 19 |
