@@ -67,6 +67,8 @@ the task is not about slot filling anymore.
 | Camera-ready system papers | Friday, June 25 |
 | Shared-task presentations at AKBC / ACL 2027 | August 18 or 19 |
 
+All deadlines are 23:59 [AoE](https://www.timeanddate.com/time/zones/aoe) (Anywhere on Earth).
+
 ## Task
 
 **Input:** An entity, for example `Association for Computational Linguistics`.
