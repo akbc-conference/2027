@@ -166,7 +166,7 @@ so that every step can be inspected.
 | Step | Rule |
 | --- | --- |
 | Format | The file must be a readable UTF-8 CSV with the columns `subject`, `predicate`, `object`; otherwise the submission is rejected. |
-| Subjects | Rows with an empty field, or whose subject is not an entity of the split, are dropped. Entities are matched after normalising Unicode, dashes, spaces and case, so typographic variants are accepted. |
+| Subjects | Rows with an empty field, or whose subject is not an entity of the split, are dropped. Entities are matched after normalising Unicode, dashes, spaces and case, and removing invisible characters such as zero-width spaces, so typographic variants are accepted. A field with only spaces and invisible characters counts as empty. |
 | Exact duplicates | A triple with the same predicate and object as an earlier one of the same entity (after the same normalising) is dropped. |
 | Cap | The first 500 triples of each entity, in file order, are kept. |
 | Same-fact duplicates | Triples that state the same fact as an earlier triple of the same entity in other words are dropped, so that paraphrasing a fact does not raise the score. GLM-5.3-Flash reads each entity's triples and lists the repetitions, each with a reason. Two triples count as the same fact when each implies the other: wording, units and formatting may differ, and a bracket that only describes a value adds nothing; a more specific or more precise value, a different relation or a merely related value is a different fact. The earliest triple of each group is kept. |
@@ -178,8 +178,8 @@ model tend to repeat themselves.
 
 The judge is Gemma 4 26B-A4B at temperature 0.
 
-**Precision.** 1,000 of the checked triples are sampled: repeatedly a random entity, then a random triple of it
-(seed 42). For each sampled triple, the 10 passages (chunks of at most 500 characters) of the entity's Wikipedia
+**Precision.** 1,000 of the checked triples are sampled: repeatedly a random entity, then a random triple of it.
+For each sampled triple, the 10 passages (chunks of at most 500 characters) of the entity's Wikipedia
 article and web documents most similar to the triple are retrieved (embeddings: text-embedding-3-small), and the
 judge decides whether the passages entail the triple, contradict it, or neither. Precision is the share entailed.
 
@@ -190,10 +190,9 @@ count as not covered.
 
 **F1** is the harmonic mean of precision and recall.
 
-Sampling with a fixed seed makes the sample a function of the submission: two runs on the same checked triples
-judge the same triples. The judge runs at temperature 0, but the deduplication model is not fully deterministic,
-so two runs of the same submission can differ slightly (in one comparison, F1 0.181 against 0.184). Official
-scores come from one run per submission.
+Every run draws a new random sample, so two runs of the same submission judge different triples and their scores
+differ slightly; the deduplication model is not fully deterministic either. Official scores come from one run per
+submission.
 
 ## Baseline
 
